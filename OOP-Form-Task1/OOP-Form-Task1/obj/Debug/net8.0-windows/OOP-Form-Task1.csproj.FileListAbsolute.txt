@@ -1,0 +1,16 @@
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\bin\Debug\net8.0-windows\OOP-Form-Task1.exe
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\bin\Debug\net8.0-windows\OOP-Form-Task1.deps.json
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\bin\Debug\net8.0-windows\OOP-Form-Task1.runtimeconfig.json
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\bin\Debug\net8.0-windows\OOP-Form-Task1.dll
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\bin\Debug\net8.0-windows\OOP-Form-Task1.pdb
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.csproj.GenerateResource.cache
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.AssemblyInfoInputs.cache
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.AssemblyInfo.cs
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.csproj.CoreCompileInputs.cache
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.dll
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\refint\OOP-Form-Task1.dll
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.pdb
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP-Form-Task1.genruntimeconfig.cache
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\ref\OOP-Form-Task1.dll
+C:\Users\TEXON\source\repos\OOP-Form-Task1\OOP-Form-Task1\obj\Debug\net8.0-windows\OOP_Form_Task1.Form1.resources
