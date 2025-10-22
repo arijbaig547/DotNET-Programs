@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOP-Form-Task1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+50271133f440c2b7899be6f60a6ab44a491f60e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOP-Form-Task1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOP-Form-Task1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
